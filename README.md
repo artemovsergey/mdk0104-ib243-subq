@@ -5,7 +5,6 @@
 - [Сайт курса](https://artemovsergey.github.io/mdk0104-ib243-subq/)
 - [Лекции](https://artemovsergey.github.io/mdk0104-ib243-subq/#lectures)
 - [Практики](https://artemovsergey.github.io/mdk0104-ib243-subq/#practices)
-- [Инструменты, которыми сделан курс](https://artemovsergey.github.io/mdk0104-ib243-subq/tools.html)
 - [Интерактив: HTTP-запрос вживую](https://artemovsergey.github.io/mdk0104-ib243-subq/interactive/request.html)
 
 ## Тестирование

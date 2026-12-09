@@ -83,16 +83,16 @@ def readme_text(plan: dict, meta: dict) -> str:
     lines = [f"# {title}", ""]
     pages = str(meta.get("pages_base") or "").rstrip("/")
     if pages:
-        lines.extend([
-            "## Смотреть онлайн",
-            "",
+        links = [
             f"- [Сайт курса]({pages}/)",
             f"- [Лекции]({pages}/#lectures)",
             f"- [Практики]({pages}/#practices)",
-            f"- [Инструменты, которыми сделан курс]({pages}/tools.html)",
-            f"- [Интерактив: HTTP-запрос вживую]({pages}/interactive/request.html)",
-            "",
-        ])
+        ]
+        if (ROOT / "docs" / "tools-used.yml").exists():
+            links.append(f"- [Инструменты, которыми сделан курс]({pages}/tools.html)")
+        if (ROOT / "templates" / "interactive" / "request.html").exists():
+            links.append(f"- [Интерактив: HTTP-запрос вживую]({pages}/interactive/request.html)")
+        lines.extend(["## Смотреть онлайн", "", *links, ""])
     block = testing_block(meta)
     if block:
         lines.extend(block.splitlines())

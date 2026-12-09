@@ -23,5 +23,5 @@ exclude = [
   '^http://prep\.scc/',
   # Ссылка на собственную публикацию: job links может стартовать раньше
   # pages, и тогда ещё не задеплоенная страница выглядит как 404.
-  '^https://artemovsergey\.github\.io/mdk0104-ib243/',
+  '^https://artemovsergey\.github\.io/mdk0104-ib243-(subq|flash)/',
 ]
