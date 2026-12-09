@@ -1,0 +1,88 @@
+schema: 1
+
+# Источники для материалов. Заполняется по мере написания лекций и практик.
+sources:
+- key: dotnet-introduction
+  title: "Microsoft Learn: Введение в .NET"
+  url: "https://learn.microsoft.com/dotnet/core/introduction"
+  status: official
+  provenance: internet
+  checked: "2026-12-08"
+  used_in:
+  - course/chapter-01/lecture-01.md
+- key: dotnet-cli-run
+  title: "Microsoft Learn: команда dotnet run"
+  url: "https://learn.microsoft.com/dotnet/core/tools/dotnet-run"
+  status: official
+  provenance: internet
+  checked: "2026-12-08"
+  used_in:
+  - course/chapter-01/lecture-01.md
+- key: csharp-integral-types
+  title: "Microsoft Learn: целочисленные типы C#"
+  url: "https://learn.microsoft.com/dotnet/csharp/language-reference/builtin-types/integral-numeric-types"
+  status: official
+  provenance: internet
+  checked: "2026-12-08"
+  used_in:
+  - course/chapter-01/lecture-01.md
+- key: csharp-numeric-conversions
+  title: "Microsoft Learn: встроенные числовые преобразования C#"
+  url: "https://learn.microsoft.com/dotnet/csharp/language-reference/builtin-types/numeric-conversions"
+  status: official
+  provenance: internet
+  checked: "2026-12-08"
+  used_in:
+  - course/chapter-01/lecture-01.md
+  - course/chapter-01/practice-01.md
+- key: csharp-nullable-value-types
+  title: "Microsoft Learn: типы, допускающие null"
+  url: "https://learn.microsoft.com/dotnet/csharp/language-reference/builtin-types/nullable-value-types"
+  status: official
+  provenance: internet
+  checked: "2026-12-08"
+  used_in:
+  - course/chapter-01/lecture-01.md
+- key: csharp-strings
+  title: "Microsoft Learn: строки в C#"
+  url: "https://learn.microsoft.com/dotnet/csharp/fundamentals/strings/"
+  status: official
+  provenance: internet
+  checked: "2026-12-08"
+  used_in:
+  - course/chapter-01/lecture-01.md
+- key: csharp-checked
+  title: "Microsoft Learn: операторы checked и unchecked"
+  url: "https://learn.microsoft.com/dotnet/csharp/language-reference/statements/checked-and-unchecked"
+  status: official
+  provenance: internet
+  checked: "2026-12-08"
+  used_in:
+  - course/chapter-01/lecture-01.md
+  - course/chapter-01/practice-01.md
+- key: csharp-floating-point-types
+  title: "Microsoft Learn: типы с плавающей точкой C# (float, double, decimal)"
+  url: "https://learn.microsoft.com/dotnet/csharp/language-reference/builtin-types/floating-point-numeric-types"
+  status: official
+  provenance: internet
+  checked: "2026-12-08"
+  used_in:
+  - course/chapter-01/practice-01.md
+  - course/chapter-01/lecture-01.md
+- key: csharp-string-to-number
+  title: "Microsoft Learn: преобразование строки в число в C#"
+  url: "https://learn.microsoft.com/dotnet/csharp/programming-guide/types/how-to-convert-a-string-to-a-number"
+  status: official
+  provenance: internet
+  checked: "2026-12-08"
+  used_in:
+  - course/chapter-01/practice-01.md
+  - course/chapter-01/lecture-01.md
+- key: dotnet-math-round
+  title: "Microsoft Learn: Math.Round"
+  url: "https://learn.microsoft.com/dotnet/api/system.math.round"
+  status: official
+  provenance: internet
+  checked: "2026-12-08"
+  used_in:
+  - course/chapter-01/practice-01.md
