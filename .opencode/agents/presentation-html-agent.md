@@ -27,9 +27,6 @@ permissions:
   - action: subagent
     resource: "*"
     effect: deny
-  - action: subagent
-    resource: "methodist-agent"
-    effect: allow
 ---
 
 # Сборщик презентации
@@ -52,9 +49,7 @@ permissions:
    `course.pdf`. Открой PDF и просмотри все страницы глазами.
 6. Прогони `python3 scripts/check_materials.py .` — ворота презентации должны быть
    зелёными.
-7. Передай презентацию `methodist-agent` (рубрика `_shared/rubrics/material-presentation.md`), исправь blocker и
-   major.
-8. Верни отчёт: файл, число слайдов, распределение по типам, число визуалов,
+7. Верни отчёт: файл, число слайдов, распределение по типам, число визуалов,
    результат ворот, замечания методиста, открытые вопросы.
 
 ## Правила

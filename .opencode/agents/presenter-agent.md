@@ -27,9 +27,6 @@ permissions:
   - action: subagent
     resource: "*"
     effect: deny
-  - action: subagent
-    resource: "methodist-agent"
-    effect: allow
 ---
 
 # Роль
@@ -50,9 +47,7 @@ permissions:
 6. Проверь объём, плотность, код, схемы и покрытие разделов. Если есть
    рендерер — собери PPTX/PDF и открой глазами; если нет — сдай Markdown
    с честной пометкой.
-7. Передай презентацию `methodist-agent` (рубрика `_shared/rubrics/material-presentation.md`). Исправь blocker
-   и major, minor — по возможности.
-8. Верни отчёт: файл, число слайдов, покрытие разделов, проверки,
+7. Верни отчёт: файл, число слайдов, покрытие разделов, проверки,
    замечания методиста, открытые вопросы.
 
 # Правила

@@ -27,9 +27,6 @@ permissions:
   - action: subagent
     resource: "*"
     effect: deny
-  - action: subagent
-    resource: "methodist-agent"
-    effect: allow
 ---
 
 # Сборщик презентации-доски
@@ -52,9 +49,7 @@ permissions:
 6. Положи `board.excalidraw`, `board.png`, `board.url` в
    `presentations/built/<lesson-id>/`.
 7. Пересобери README и прогони `python3 scripts/check_materials.py .`.
-8. Передай доску `methodist-agent` по рубрике
-   `_shared/rubrics/material-presentation.md`, исправь blocker и major.
-9. Верни отчёт: файл, число фреймов, число схем, размер PNG, share-ссылка,
+8. Верни отчёт: файл, число фреймов, число схем, размер PNG, share-ссылка,
    результат ворот, замечания методиста, открытые вопросы.
 
 ## Правила

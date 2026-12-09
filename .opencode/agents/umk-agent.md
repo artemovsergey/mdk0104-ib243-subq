@@ -27,9 +27,6 @@ permissions:
   - action: subagent
     resource: "*"
     effect: deny
-  - action: subagent
-    resource: "methodist-agent"
-    effect: allow
 ---
 
 # Сборщик УМК
@@ -52,8 +49,7 @@ permissions:
 4. Собери `dist/umk/umk.md` в порядке плана.
 5. Собери `dist/umk/umk.docx` и `.pdf`; титул — из шаблона.
 6. Проверь содержание, таблицы, источники и приложения.
-7. Передай `methodist-agent` по рубрике `_shared/rubrics/umk-layout.md`.
-8. Верни отчёт: что собрано, какие проверки пройдены, что осталось.
+7. Верни отчёт: что собрано, какие проверки пройдены, что осталось.
 
 ## Правила
 

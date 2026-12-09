@@ -1,0 +1,15 @@
+/home/user1/work/mdk0104-ib243-subq/course/chapter-01/assets/exec/1-l1/demo/bin/Debug/net10.0/demo
+/home/user1/work/mdk0104-ib243-subq/course/chapter-01/assets/exec/1-l1/demo/bin/Debug/net10.0/demo.deps.json
+/home/user1/work/mdk0104-ib243-subq/course/chapter-01/assets/exec/1-l1/demo/bin/Debug/net10.0/demo.runtimeconfig.json
+/home/user1/work/mdk0104-ib243-subq/course/chapter-01/assets/exec/1-l1/demo/bin/Debug/net10.0/demo.dll
+/home/user1/work/mdk0104-ib243-subq/course/chapter-01/assets/exec/1-l1/demo/bin/Debug/net10.0/demo.pdb
+/home/user1/work/mdk0104-ib243-subq/course/chapter-01/assets/exec/1-l1/demo/obj/Debug/net10.0/demo.GeneratedMSBuildEditorConfig.editorconfig
+/home/user1/work/mdk0104-ib243-subq/course/chapter-01/assets/exec/1-l1/demo/obj/Debug/net10.0/demo.AssemblyInfoInputs.cache
+/home/user1/work/mdk0104-ib243-subq/course/chapter-01/assets/exec/1-l1/demo/obj/Debug/net10.0/demo.AssemblyInfo.cs
+/home/user1/work/mdk0104-ib243-subq/course/chapter-01/assets/exec/1-l1/demo/obj/Debug/net10.0/demo.csproj.CoreCompileInputs.cache
+/home/user1/work/mdk0104-ib243-subq/course/chapter-01/assets/exec/1-l1/demo/obj/Debug/net10.0/demo.sourcelink.json
+/home/user1/work/mdk0104-ib243-subq/course/chapter-01/assets/exec/1-l1/demo/obj/Debug/net10.0/demo.dll
+/home/user1/work/mdk0104-ib243-subq/course/chapter-01/assets/exec/1-l1/demo/obj/Debug/net10.0/refint/demo.dll
+/home/user1/work/mdk0104-ib243-subq/course/chapter-01/assets/exec/1-l1/demo/obj/Debug/net10.0/demo.pdb
+/home/user1/work/mdk0104-ib243-subq/course/chapter-01/assets/exec/1-l1/demo/obj/Debug/net10.0/demo.genruntimeconfig.cache
+/home/user1/work/mdk0104-ib243-subq/course/chapter-01/assets/exec/1-l1/demo/obj/Debug/net10.0/ref/demo.dll

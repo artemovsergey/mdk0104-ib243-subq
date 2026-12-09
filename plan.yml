@@ -1,3 +1,5 @@
+# Сгенерировано скиллом build-course-plan; руками не править.
+# Источник: course.yaml, syllabus/ktp.yml, syllabus/outcomes.yml, заготовки занятий.
 schema: 1
 course:
   code: МДК 01.04
@@ -87,7 +89,7 @@ sections:
     file: course/chapter-01/lecture-01.md
     presentation: course/chapter-01/presentation-01.md
     slides: ''
-    planned: true
+    planned: false
   - id: 1-p1
     kind: practice
     number: 2

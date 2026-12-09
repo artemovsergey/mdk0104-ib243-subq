@@ -27,9 +27,6 @@ permissions:
   - action: subagent
     resource: "*"
     effect: deny
-  - action: subagent
-    resource: "methodist-agent"
-    effect: allow
 ---
 
 # Планировщик курса

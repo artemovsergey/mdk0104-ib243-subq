@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900" role="img" aria-labelledby="title desc">
+  <title id="title">Что хранит переменная: значение, ссылка или null</title>
+  <desc id="desc">Три карточки: int хранит само значение 42, string хранит ссылку на объект String в управляемой куче, int? хранит значение вместе с флагом HasValue, который равен false для null.</desc>
+  <rect width="1600" height="900" fill="#F8FAFC"/>
+
+  <text x="80" y="86" font-family="Inter, 'Segoe UI', sans-serif" font-size="44" font-weight="700" fill="#0F2740">Что хранит переменная: значение, ссылка или null</text>
+
+  <!-- Card 1 -->
+  <rect x="80" y="140" width="420" height="560" rx="14" fill="#FFFFFF" stroke="#0F2740" stroke-width="2"/>
+  <text x="290" y="196" text-anchor="middle" font-family="'JetBrains Mono', Consolas, monospace" font-size="28" fill="#0F2740">int count = 42;</text>
+  <rect x="170" y="270" width="240" height="100" rx="10" fill="#14B8A6" fill-opacity="0.15" stroke="#14B8A6" stroke-width="2"/>
+  <text x="290" y="334" text-anchor="middle" font-family="'JetBrains Mono', Consolas, monospace" font-size="34" fill="#0F2740">42</text>
+  <text x="290" y="560" text-anchor="middle" font-family="Inter, 'Segoe UI', sans-serif" font-size="26" fill="#0F2740">Значимый тип.</text>
+  <text x="290" y="600" text-anchor="middle" font-family="Inter, 'Segoe UI', sans-serif" font-size="24" fill="#64748B">Переменная хранит само</text>
+  <text x="290" y="634" text-anchor="middle" font-family="Inter, 'Segoe UI', sans-serif" font-size="24" fill="#64748B">значение: 4 байта числа 42.</text>
+
+  <!-- Card 2 -->
+  <rect x="590" y="140" width="420" height="560" rx="14" fill="#FFFFFF" stroke="#0F2740" stroke-width="2"/>
+  <text x="800" y="196" text-anchor="middle" font-family="'JetBrains Mono', Consolas, monospace" font-size="28" fill="#0F2740">string name = "ИБ-243";</text>
+  <rect x="680" y="260" width="240" height="80" rx="10" fill="#14B8A6" fill-opacity="0.15" stroke="#14B8A6" stroke-width="2"/>
+  <text x="800" y="310" text-anchor="middle" font-family="Inter, 'Segoe UI', sans-serif" font-size="26" fill="#0F2740">ссылка</text>
+  <line x1="800" y1="340" x2="800" y2="400" stroke="#14B8A6" stroke-width="3" marker-end="url(#arrow)"/>
+  <rect x="650" y="410" width="300" height="110" rx="10" fill="#FFFFFF" stroke="#0F2740" stroke-width="2"/>
+  <text x="800" y="452" text-anchor="middle" font-family="Inter, 'Segoe UI', sans-serif" font-size="24" fill="#0F2740">объект String</text>
+  <text x="800" y="488" text-anchor="middle" font-family="'JetBrains Mono', Consolas, monospace" font-size="24" fill="#0F2740">"ИБ-243"</text>
+  <text x="800" y="560" text-anchor="middle" font-family="Inter, 'Segoe UI', sans-serif" font-size="26" fill="#0F2740">Ссылочный тип.</text>
+  <text x="800" y="600" text-anchor="middle" font-family="Inter, 'Segoe UI', sans-serif" font-size="24" fill="#64748B">В переменной ссылка</text>
+  <text x="800" y="634" text-anchor="middle" font-family="Inter, 'Segoe UI', sans-serif" font-size="24" fill="#64748B">на объект в куче.</text>
+
+  <!-- Card 3 -->
+  <rect x="1100" y="140" width="420" height="560" rx="14" fill="#FFFFFF" stroke="#0F2740" stroke-width="2"/>
+  <text x="1310" y="196" text-anchor="middle" font-family="'JetBrains Mono', Consolas, monospace" font-size="28" fill="#0F2740">int? missing = null;</text>
+  <rect x="1190" y="270" width="240" height="130" rx="10" fill="#14B8A6" fill-opacity="0.15" stroke="#14B8A6" stroke-width="2"/>
+  <text x="1310" y="318" text-anchor="middle" font-family="'JetBrains Mono', Consolas, monospace" font-size="26" fill="#0F2740">HasValue: false</text>
+  <text x="1310" y="360" text-anchor="middle" font-family="'JetBrains Mono', Consolas, monospace" font-size="26" fill="#0F2740">Value: нет</text>
+  <text x="1310" y="560" text-anchor="middle" font-family="Inter, 'Segoe UI', sans-serif" font-size="26" fill="#0F2740">Nullable&lt;T&gt;.</text>
+  <text x="1310" y="600" text-anchor="middle" font-family="Inter, 'Segoe UI', sans-serif" font-size="24" fill="#64748B">Кроме значения хранит</text>
+  <text x="1310" y="634" text-anchor="middle" font-family="Inter, 'Segoe UI', sans-serif" font-size="24" fill="#64748B">флаг: есть ли оно.</text>
+
+  <text x="80" y="800" font-family="Inter, 'Segoe UI', sans-serif" font-size="24" fill="#64748B">Тип задаёт, что лежит в переменной, сколько места это занимает и какие операции допустимы.</text>
+
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#14B8A6"/>
+    </marker>
+  </defs>
+</svg>
