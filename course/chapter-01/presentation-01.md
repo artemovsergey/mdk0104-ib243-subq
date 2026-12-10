@@ -52,7 +52,7 @@
 
 ## Версия SDK объясняет загадочные ошибки сборки
 
-```text
+```console
 $ dotnet --version
 10.0.402
 ```
@@ -77,7 +77,7 @@ $ dotnet --version
 
 ## dotnet run собирает и запускает проект
 
-```text
+```console
 $ dotnet run
 Привет, ИБ-243!
 ```
