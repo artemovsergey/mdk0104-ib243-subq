@@ -109,7 +109,7 @@ sections:
     file: course/chapter-01/practice-01.md
     presentation: course/chapter-01/presentation-02.md
     slides: ''
-    planned: true
+    planned: false
   - id: 1-l2
     kind: lecture
     number: 3

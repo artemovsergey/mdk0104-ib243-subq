@@ -42,7 +42,7 @@
 
 ## Сборка хранит IL, а JIT переводит его в машинный код
 
-![Схема пути: Program.cs, компилятор C#, сборка с IL, CLR с JIT и процессор](diagrams/1-l1/program-lifecycle.svg)
+![Схема пути: Program.cs, компилятор C#, сборка с IL, CLR с JIT и процессор](assets/diagrams/1-l1/program-lifecycle.svg)
 
 Схема: Roslyn собирает Program.cs в сборку с IL, CLR через JIT переводит IL в команды процессора, рядом BCL
 
@@ -334,7 +334,7 @@ Console.WriteLine($"found.Value: {found.Value}");
 
 ## int? и string? устроены по-разному
 
-![Схема: int хранит значение, string хранит ссылку на объект, int? хранит значение и флаг](diagrams/1-l1/value-vs-reference.svg)
+![Схема: int хранит значение, string хранит ссылку на объект, int? хранит значение и флаг](assets/diagrams/1-l1/value-vs-reference.svg)
 
 Схема: int хранит число, string — ссылку на объект в куче, int? — значение и флаг HasValue
 

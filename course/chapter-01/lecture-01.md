@@ -69,7 +69,7 @@ runtime. Этим объясняется странная на первый вз
 
 ### Путь от исходника до процессора
 
-![Схема пути: Program.cs, компилятор C#, сборка с IL, CLR с JIT и процессор](diagrams/1-l1/program-lifecycle.svg)
+![Схема пути: Program.cs, компилятор C#, сборка с IL, CLR с JIT и процессор](assets/diagrams/1-l1/program-lifecycle.svg)
 
 *На схеме: компилятор C# (Roslyn) превращает `Program.cs` в сборку `demo.dll`
 с промежуточным кодом IL и метаданными. CLR загружает сборку, JIT-компилятор
@@ -659,7 +659,7 @@ total после ?? 0: 0
 
 ### Три вида переменных на схеме
 
-![Схема: int хранит значение, string хранит ссылку на объект, int? хранит значение и флаг](diagrams/1-l1/value-vs-reference.svg)
+![Схема: int хранит значение, string хранит ссылку на объект, int? хранит значение и флаг](assets/diagrams/1-l1/value-vs-reference.svg)
 
 *На схеме три карточки. `int count = 42` хранит само число. `string name`
 хранит ссылку на объект `String` в куче. `int? missing = null` хранит
