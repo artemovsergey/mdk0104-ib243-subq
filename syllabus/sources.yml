@@ -86,3 +86,51 @@ sources:
   checked: "2026-12-08"
   used_in:
   - course/chapter-01/practice-01.md
+- key: csharp-selection-statements
+  title: "Microsoft Learn: операторы выбора (if, switch)"
+  url: "https://learn.microsoft.com/dotnet/csharp/language-reference/statements/selection-statements"
+  status: official
+  provenance: internet
+  checked: "2026-12-10"
+  used_in:
+  - course/chapter-01/lecture-02.md
+- key: csharp-iteration-statements
+  title: "Microsoft Learn: операторы циклов (while, do, for, foreach)"
+  url: "https://learn.microsoft.com/dotnet/csharp/language-reference/statements/iteration-statements"
+  status: official
+  provenance: internet
+  checked: "2026-12-10"
+  used_in:
+  - course/chapter-01/lecture-02.md
+- key: csharp-patterns
+  title: "Microsoft Learn: сопоставление с образцом"
+  url: "https://learn.microsoft.com/dotnet/csharp/language-reference/operators/patterns"
+  status: official
+  provenance: internet
+  checked: "2026-12-10"
+  used_in:
+  - course/chapter-01/lecture-02.md
+- key: csharp-switch-expression
+  title: "Microsoft Learn: switch-выражение"
+  url: "https://learn.microsoft.com/dotnet/csharp/language-reference/operators/switch-expression"
+  status: official
+  provenance: internet
+  checked: "2026-12-10"
+  used_in:
+  - course/chapter-01/lecture-02.md
+- key: dotnet-span-memory
+  title: "Microsoft Learn: рекомендации по Memory<T> и Span<T>"
+  url: "https://learn.microsoft.com/dotnet/standard/memory-and-spans/memory-t-usage-guidelines"
+  status: official
+  provenance: internet
+  checked: "2026-12-10"
+  used_in:
+  - course/chapter-01/lecture-02.md
+- key: dotnet-collections
+  title: "Microsoft Learn: коллекции .NET"
+  url: "https://learn.microsoft.com/dotnet/standard/collections/"
+  status: official
+  provenance: internet
+  checked: "2026-12-10"
+  used_in:
+  - course/chapter-01/lecture-02.md

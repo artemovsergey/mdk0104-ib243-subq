@@ -120,7 +120,13 @@ sections:
     outcomes:
     - ПК 1.2
     - ОК 2
-    sources: []
+    sources:
+    - csharp-selection-statements
+    - csharp-iteration-statements
+    - csharp-patterns
+    - csharp-switch-expression
+    - dotnet-span-memory
+    - dotnet-collections
     file: course/chapter-01/lecture-02.md
     presentation: course/chapter-01/presentation-03.md
     slides: ''
