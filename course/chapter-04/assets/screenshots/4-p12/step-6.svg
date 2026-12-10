@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="450" viewBox="0 0 800 450">
+<rect width="800" height="450" rx="12" fill="#0f172a"/>
+<rect x="0" y="0" width="800" height="44" rx="12" fill="#1e293b"/>
+<circle cx="24" cy="22" r="6" fill="#ef4444"/><circle cx="46" cy="22" r="6" fill="#f59e0b"/><circle cx="68" cy="22" r="6" fill="#22c55e"/>
+<text x="96" y="28" fill="#94a3b8" font-family="DejaVu Sans, sans-serif" font-size="16">practice-12 · ожидаемый результат</text>
+<text x="40" y="110" fill="#5eead4" font-family="DejaVu Sans Mono, monospace" font-size="22">$ chapter-04 · step-6.svg</text>
+<text x="40" y="170" fill="#e2e8f0" font-family="DejaVu Sans, sans-serif" font-size="20">Схема шага: команда, ввод и ожидаемый вывод.</text>
+<text x="40" y="210" fill="#94a3b8" font-family="DejaVu Sans, sans-serif" font-size="18">Это не снимок экрана, а опорная схема для выполнения.</text>
+<rect x="40" y="270" width="720" height="110" rx="8" fill="#111827" stroke="#334155"/>
+<text x="60" y="310" fill="#cbd5e1" font-family="DejaVu Sans Mono, monospace" font-size="18">Проверка: выполните команду шага.</text>
+<text x="60" y="345" fill="#cbd5e1" font-family="DejaVu Sans Mono, monospace" font-size="18">Ожидаемо: результат совпадает с текстом шага.</text>
+</svg>

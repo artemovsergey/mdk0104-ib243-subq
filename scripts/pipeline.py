@@ -94,6 +94,7 @@ KIND_RUBRICS = {
     "lecture": "material-lecture@1",
     "practice": "material-practice@1",
     "selfwork": "material-practice@1",
+    "selfstudy": "material-practice@1",
     "lab": "material-practice@1",
     "presentation": "material-presentation@1",
 }
@@ -101,6 +102,7 @@ KIND_AGENTS = {
     "lecture": ("lecturer-agent", "write-deep-lecture"),
     "practice": ("practitioner-agent", "write-guided-practice"),
     "selfwork": ("practitioner-agent", "write-guided-practice"),
+    "selfstudy": ("practitioner-agent", "write-guided-practice"),
     "lab": ("practitioner-agent", "write-guided-practice"),
     "presentation": ("presenter-agent", "build-presentation"),
 }
@@ -1920,6 +1922,21 @@ def _run_loop(
                 if once:
                     return 1
                 continue
+
+            if target.stage == 4:
+                # Материал написан: переносим planned=false из frontmatter в plan.yml,
+                # иначе ворота видят заготовку и валят только что созданный файл.
+                plan_tool = ROOT / ".agents/skills/build-course-plan/scripts/build_plan.py"
+                if plan_tool.exists():
+                    sync = subprocess.run(
+                        [sys.executable, str(plan_tool)],
+                        cwd=ROOT,
+                        capture_output=True,
+                        text=True,
+                    )
+                    if sync.returncode != 0:
+                        print(sync.stdout[-1000:])
+                        print(sync.stderr[-1000:], file=sys.stderr)
 
         builder_failed = False
         for builder, builder_skill in target.builders:
