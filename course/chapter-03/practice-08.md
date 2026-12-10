@@ -229,6 +229,6 @@ public sealed class DataServiceTests
 
 1. Asynchronous programming with async and await. — URL: https://learn.microsoft.com/dotnet/csharp/asynchronous-programming/
 2. Task-based asynchronous pattern (TAP). — URL: https://learn.microsoft.com/dotnet/standard/asynchronous-programming-patterns/task-based-asynchronous-pattern-tap
-3. Getting started with xUnit.net. — URL: https://xunit.net/docs/getting-started/
+3. Getting started with xUnit.net. — URL: https://xunit.net/
 
 Дата обращения: 10.12.2026.

@@ -248,6 +248,6 @@ public class EventQueryTests
 
 - [LINQ в C#](https://learn.microsoft.com/dotnet/csharp/linq/)
 - [Unit testing C# with xUnit](https://learn.microsoft.com/dotnet/core/testing/unit-testing-with-dotnet-test)
-- [xUnit.net: Getting Started](https://xunit.net/docs/getting-started)
+- [xUnit.net: Getting Started](https://xunit.net/)
 
 Дата сверки источников: 10.12.2026.

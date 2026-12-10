@@ -269,6 +269,6 @@ Total:     5, Duration: 52 ms - BankApp.Tests.dll (net10.0)
 
 1. [C# documentation](https://learn.microsoft.com/dotnet/csharp/)
 2. [Unit testing C# with xUnit and dotnet test](https://learn.microsoft.com/dotnet/core/testing/unit-testing-csharp-with-xunit)
-3. [xUnit.net documentation](https://xunit.net/docs/getting-started)
+3. [xUnit.net documentation](https://xunit.net/)
 
 Дата сверки источников: 10.12.2026.
