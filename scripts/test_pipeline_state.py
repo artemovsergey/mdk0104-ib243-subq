@@ -206,7 +206,7 @@ class PipelineStateTest(unittest.TestCase):
     def test_next_points_to_unfinished_lesson(self) -> None:
         result = self.repo.run("next")
         self.assertIn("1-l1", result.stdout)
-        self.assertIn("lecturer-agent", result.stdout)
+        self.assertIn("content-agent", result.stdout)
 
     def test_next_after_lecture_points_to_presentation(self) -> None:
         self.repo.write(
@@ -215,7 +215,7 @@ class PipelineStateTest(unittest.TestCase):
         )
         result = self.repo.run("next")
         self.assertIn("1-l1-presentation", result.stdout)
-        self.assertIn("presenter-agent", result.stdout)
+        self.assertIn("content-agent", result.stdout)
 
     def test_reviewed_presentation_without_build_runs_builders(self) -> None:
         presentation = "# Презентация\n\nСлайд.\n"
@@ -230,8 +230,7 @@ class PipelineStateTest(unittest.TestCase):
         )
         result = self.repo.run("next")
         self.assertIn("1-l1-presentation", result.stdout)
-        self.assertIn("presentation-html-agent", result.stdout)
-        self.assertIn("presentation-board-agent", result.stdout)
+        self.assertIn("Сборщики: content-agent", result.stdout)
         self.assertNotIn("Агент: presenter-agent", result.stdout)
 
     def test_next_without_plan_starts_at_repository(self) -> None:
@@ -273,7 +272,7 @@ class PipelineStateTest(unittest.TestCase):
     def test_run_dry_run_shows_agent(self) -> None:
         result = self.repo.run("run", "--dry-run")
         self.assertEqual(result.returncode, 0, result.stdout)
-        self.assertIn("lecturer-agent", result.stdout)
+        self.assertIn("content-agent", result.stdout)
         self.assertIn("--yes", result.stdout)
 
     def test_run_blocks_after_three_failed_attempts(self) -> None:
