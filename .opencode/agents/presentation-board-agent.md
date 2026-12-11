@@ -1,7 +1,7 @@
 ---
 description: Собирает презентацию-доску Excalidraw из готовой markdown-презентации занятия — фреймы 1600×900, схемы лекции, код, предпросмотр и публичная share-ссылка. Лекцию и факты не переписывает.
 mode: all
-model: opencode-go/deepseek-v4.1-flash
+model: opencode-go/subq-savant-1.4-free
 permissions:
   - action: edit
     resource: "*"
