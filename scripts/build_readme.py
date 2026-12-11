@@ -188,6 +188,8 @@ def readme_text(plan: dict, meta: dict) -> str:
         extra.append("- [Календарно-тематический план](syllabus/ktp.md)")
     if (ROOT / "docs" / "pipeline.md").exists():
         extra.append("- [Как устроен курс и пайплайн](docs/pipeline.md)")
+    if (ROOT / "TOOLING.md").exists():
+        extra.append("- [Инструментарий курса](TOOLING.md)")
     if (ROOT / "docs" / "model-pilot.md").exists():
         extra.append("- [Пилот моделей: качество и цена](docs/model-pilot.md)")
     extra.append("")
