@@ -1,7 +1,7 @@
 ---
 description: Собирает plan.yml из КТП и заготовок занятий — планировщик этапа build-course-plan, материалы не пишет
 mode: all
-model: opencode-go/subq-savant-1.4-free
+model: opencode-go/deepseek-v4.1-flash
 permissions:
   - action: edit
     resource: "*"

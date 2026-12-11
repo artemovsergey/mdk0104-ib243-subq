@@ -75,3 +75,8 @@ profiles:
     description: "Одна модель на все роли: opencode-go/subq-savant-1.4-free"
     roles:
       "*": opencode-go/subq-savant-1.4-free
+
+  flash:
+    description: "Одна модель на все роли: opencode-go/deepseek-v4.1-flash"
+    roles:
+      "*": opencode-go/deepseek-v4.1-flash

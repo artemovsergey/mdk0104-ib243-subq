@@ -1,7 +1,7 @@
 ---
 description: Собирает яркую интерактивную презентацию к готовой лекции — слайды по визуальному стандарту, тема курса, анимации, заметки докладчика, PDF для печати. Лекцию и факты не переписывает.
 mode: all
-model: opencode-go/subq-savant-1.4-free
+model: opencode-go/deepseek-v4.1-flash
 permissions:
   - action: edit
     resource: "*"
