@@ -165,7 +165,10 @@ public sealed record OrderLine(
 Замените `src/Checkout/Program.cs` на короткий опыт:
 
 ```csharp
+using System.Globalization;
 using Checkout;
+
+CultureInfo.CurrentCulture = CultureInfo.InvariantCulture;
 
 OrderLine? line = OrderLine.TryParse("Клавиатура;2499.90;2;5");
 Console.WriteLine($"цена: {line?.Price}, количество: {line?.Quantity}");
@@ -207,7 +210,10 @@ dotnet run --project src/Checkout
 Замените `Program.cs` на опыт:
 
 ```csharp
+using System.Globalization;
 using Checkout;
+
+CultureInfo.CurrentCulture = CultureInfo.InvariantCulture;
 
 decimal decimalSum = 0.1m + 0.2m;
 double doubleSum = 0.1 + 0.2;
@@ -362,7 +368,10 @@ Math.Round away: 3
 Замените `src/Checkout/Program.cs` целиком на код ниже.
 
 ```csharp
+using System.Globalization;
 using Checkout;
+
+CultureInfo.CurrentCulture = CultureInfo.InvariantCulture;
 
 decimal? discount = null;
 Console.WriteLine($"HasValue: {discount.HasValue}");
@@ -571,8 +580,8 @@ public class OrderLineTests
 ```
 
 **Отрицательный контроль.** Прежде чем радоваться зелёному прогону,
-убедитесь, что тесты умеют падать: временно замените тело `Total()` на
-`return 0m;`, запустите `dotnet test --nologo` и посмотрите на красные тесты.
+убедитесь, что тесты умеют падать: сохраните копию `OrderLine.cs`,
+временно замените тело `Total()` на `return 0m;`, запустите `dotnet test --nologo` и посмотрите на красные тесты.
 Верните реализацию обратно — только после этого переходите к финальному
 прогону.
 
