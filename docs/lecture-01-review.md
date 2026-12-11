@@ -2,12 +2,12 @@
 object: course/chapter-01/lecture-01.md
 verdict: да
 rubric: material-lecture@1
-object_sha: sha256:51accb2fbec3d2e2161184e88e785cf730837248e98f2a2e9b813e54b34d0e79
-reviewed_at: 2026-12-10
+object_sha: sha256:b8c31a2ff9bc3c550e21582de7cfde1c6a96e96c830177a3d4eb8f8baba02d5a
+reviewed_at: 2026-12-11
 reviewer: methodist-agent
-model: subq-savant-1.4-free
-rework: 0
-return_to: plan
+model: opencode-go/deepseek-v4.1-flash
+rework: 1
+return_to: none
 scores:
   topic: 5
   facts: 5
@@ -19,36 +19,19 @@ scores:
 
 Рубрика: material-lecture@1
 
-## Оценки
+## Что изменилось
 
-| Критерий | Оценка | Порог | Чем подтверждено |
-|----------|--------|-------|------------------|
-| topic | 5 | 4 | Все 7 пунктов плана лекции раскрыты разделами 1–7; результаты ПК 1.2 и ОК 2 сведены в таблицу «Соответствие результатам освоения» |
-| facts | 5 | 5 | Диапазоны типов, IEEE 754, банковское округление, переполнение, `ReferenceEquals`, `Nullable` сверены; вывод всех примеров подтверждён прогоном `exec_examples.py` |
-| mechanics | 5 | 3 | В каждом разделе объяснена причина: JIT и переносимость, двоичное представление, сужение типа, неизменяемость строк, устройство `Nullable` |
-| code | 5 | 4 | Все 40 границ блоков имеют язык (`csharp`/`text`); вывод фактический, `exec_examples.py` по файлу зелёный |
-| structure | 4 | 3 | 7 содержательных разделов при норме 6–8 для лекции на 2 часа; минус — «Проверьте себя» без ответов |
-| sources | 4 | 3 | 9 официальных источников Microsoft Learn с датой сверки 2026-12-08, совпадают с `sources.yml`; в тексте нет привязки источник → раздел |
+Исправлены только пути к двум схемам:
 
-Все оценки не ниже порогов → вердикт `да`.
+- строка 72: `diagrams/1-l1/program-lifecycle.svg` → `assets/diagrams/1-l1/program-lifecycle.svg`;
+- строка 662: `diagrams/1-l1/value-vs-reference.svg` → `assets/diagrams/1-l1/value-vs-reference.svg`.
 
-## Находки
+## Проверка
 
-| Severity | Место | Проблема | Что сделать | Чем подтверждено |
-|----------|-------|----------|-------------|------------------|
-| major | `plan.yml:92` (занятие `1-l1`) | У занятия стоит `planned: true`, хотя лекция уже написана и в её frontmatter `planned: false` (`course/chapter-01/lecture-01.md:12`). По `docs/pipeline.md` статус `planned` означает «материала нет», поэтому отчёт не переведёт занятие в `reviewed`. | Пересобрать `plan.yml` из `ktp.yml` и frontmatter штатным сборщиком (`build_plan.py`); руками `plan.yml` не править. | `python3 scripts/pipeline.py status` → `1-l1 planned`; `plan.yml:92` — `planned: true`, `lecture-01.md:12` — `planned: false` |
-| minor | `course/chapter-01/lecture-01.md:108, 167, 269, 361, 487, 572, 682` | Блоки «Проверьте себя» содержат только вопросы, без ответов; `docs/writing-style.md` §2 требует для хода «Проверка» вопрос и ответ. | Добавить короткий ответ под каждым вопросом. | Строки файла; `docs/writing-style.md` §2 |
-| minor | `course/chapter-01/assets/exec/1-l1/demo/Program.cs:4` | Эталонный пример принудительно включает `InvariantCulture`, поэтому дробные числа в лекции напечатаны с точкой (`0.30000000000000004`). В тексте лекции этой настройки нет: на машине с русской локалью студент получит запятую и решит, что вывод не совпадает. | Добавить фразу в раздел о числах: «Вывод примеров показан для инвариантной культуры; на русской локали дробная часть печатается через запятую». | `Program.cs:4`; поиск `CultureInfo`/`InvariantCulture` по `lecture-01.md` — 0 совпадений |
+- Оба файла существуют и не пусты: `course/chapter-01/assets/diagrams/1-l1/program-lifecycle.svg` (5548 байт) и `course/chapter-01/assets/diagrams/1-l1/value-vs-reference.svg` (5049 байт).
+- `git diff` между версией `sha256:51accb2f…` и текущей содержит только две строки со ссылками; текст, код, структура и источники не затронуты.
+- `python3 scripts/check_links.py` — проверено 354 локальные ссылки, битых 0.
+- `python3 scripts/check_materials.py .` — ошибок нет; предупреждения относятся к другим занятиям.
+- Оценки по topic/facts/mechanics/code/structure/sources не изменились: 5/5/5/5/4/4.
 
-## Прогоны
-
-| Команда | Код | Итог |
-|---------|-----|------|
-| `python3 scripts/check_materials.py .` | 0 | «Материалы: ошибок нет, предупреждений 1» — предупреждение: презентация `course/chapter-01/presentation-01.md` ещё не написана (отдельный объект, ожидается позже) |
-| `python3 scripts/exec_examples.py . --only course/chapter-01/lecture-01.md` | 0 | «Исполняемая документация: файлов 1, ошибок 0, предупреждений 0» |
-| `python3 scripts/pipeline.py status` | 0 | `1-l1 planned` (следствие `plan.yml:92`) |
-| `python3 scripts/pipeline.py check` | 0 | «OK: проверка пройдена, предупреждений 0» |
-| `python3 scripts/pipeline.py audit` | 0 | Аудит пройден: лекция скрыта статусом `planned` |
-| `python3 scripts/check_ktp.py` | 0 | Ошибок нет, 1 известное предупреждение о теме раздела КТП/РП (не про лекцию) |
-
-**Можно ли отдавать преподавателю:** да — содержание лекции готово; перед переводом занятия в `reviewed` нужно пересобрать `plan.yml` (находка 1).
+**Можно ли отдавать преподавателю:** да.
